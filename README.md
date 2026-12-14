@@ -33,8 +33,6 @@
 -   📸 Screenshots
 -   🎥 Demo
 -   🎯 Future Enhancements
--   👩‍💻 Developer
--   📄 License
 
 ------------------------------------------------------------------------
 
